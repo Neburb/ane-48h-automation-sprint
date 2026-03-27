@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>48h Automation Sprint</title>
+  <meta name="description" content="I automate one painful ops workflow for small teams in 48 hours. Fixed scope. Fast ROI." />
+  <style>
+    :root{--bg:#0b0d12;--card:#111521;--text:#e9eefc;--muted:#a8b3cf;--accent:#7c5cff;--ok:#39d98a;}
+    *{box-sizing:border-box} body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background:var(--bg); color:var(--text);}
+    .wrap{max-width:920px;margin:0 auto;padding:56px 20px;}
+    .card{background:linear-gradient(180deg, rgba(124,92,255,.12), transparent 50%), var(--card); border:1px solid rgba(255,255,255,.08); border-radius:18px; padding:28px;}
+    h1{font-size:40px; line-height:1.05; margin:0 0 12px;} p{color:var(--muted); font-size:18px; line-height:1.5; margin:0 0 18px;}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:18px;}
+    @media(min-width:800px){.grid{grid-template-columns:1fr 1fr;}}
+    .pill{display:inline-block;background:rgba(124,92,255,.18); border:1px solid rgba(124,92,255,.35); color:var(--text); padding:6px 10px;border-radius:999px;font-size:13px;}
+    .btn{display:inline-block; background:var(--accent); color:white; padding:12px 16px; border-radius:12px; text-decoration:none; font-weight:700;}
+    .btn.secondary{background:transparent; border:1px solid rgba(255,255,255,.18);} 
+    ul{margin:0; padding-left:18px; color:var(--muted);} li{margin:8px 0;}
+    .kpi{display:flex; gap:10px; align-items:center; margin-top:10px; color:var(--muted);} .dot{width:10px;height:10px;border-radius:50%;background:var(--ok);}
+    .footer{margin-top:18px; font-size:14px; color:var(--muted);} .small{font-size:14px;}
+    code{background:rgba(255,255,255,.08); padding:2px 6px; border-radius:8px;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="pill">48h build • Fixed scope • Small teams (1–20)</div>
+    <h1>Automate one painful workflow in <span style="color:var(--accent)">48 hours</span>.</h1>
+    <p>Stop losing hours to copy/paste, reminders, manual reporting, lead follow-up, or support triage.
+       I deliver one end-to-end automation you can keep running.</p>
+
+    <div class="card">
+      <div class="grid">
+        <div>
+          <h2 style="margin:0 0 10px; font-size:22px;">What you get</h2>
+          <ul>
+            <li><b>1 workflow automated</b> (fixed scope, agreed upfront)</li>
+            <li><b>Working system</b> (Zapier/Make/n8n/Sheets/Notion/Slack—whatever fits)</li>
+            <li><b>10-min handoff</b> + <b>7 days tweaks</b></li>
+          </ul>
+          <div class="kpi"><span class="dot"></span><span class="small">Typical outcome: save 3–5 hours/week in 1 process.</span></div>
+        </div>
+        <div>
+          <h2 style="margin:0 0 10px; font-size:22px;">Good fits</h2>
+          <ul>
+            <li>Lead routing + follow-up sequences</li>
+            <li>Invoice / payment reminders</li>
+            <li>Weekly KPI reporting dashboards</li>
+            <li>Support ticket tagging + escalation</li>
+          </ul>
+          <p class="small" style="margin-top:12px;">Price: pilot slots (early) — discussed on the call.</p>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;">
+        <a class="btn" href="https://calendly.com/YOUR-LINK" target="_blank" rel="noreferrer">Book 15 min</a>
+        <a class="btn secondary" href="mailto:YOUR@EMAIL?subject=48h%20automation%20sprint" target="_blank" rel="noreferrer">Email instead</a>
+      </div>
+
+      <div class="footer">
+        <div><b>Fast check:</b> reply with your most annoying repetitive task — I’ll suggest 2–3 quick wins.</div>
+        <div style="margin-top:8px;">(Replace <code>YOUR-LINK</code> and <code>YOUR@EMAIL</code> before publishing.)</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
